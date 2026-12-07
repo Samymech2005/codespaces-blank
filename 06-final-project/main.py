@@ -8,6 +8,7 @@ while True:
     choice = input("Choose an option: ")
 
     if choice == "0":
+        print("Goodbye!")
         break
 
     if choice in ("1", "2", "3", "4"):
@@ -26,4 +27,4 @@ while True:
             else:
                 print("Cannot divide by zero")
     else:
-        print("Invalid option")
+        print("Unknown option")
